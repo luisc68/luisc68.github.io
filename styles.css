@@ -16,7 +16,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-x: hidden; overflow-x: clip; }
 body {
   font-family: "Space Grotesk", system-ui, sans-serif;
   background: var(--bg);
@@ -58,7 +58,8 @@ img { max-width: 100%; display: block; }
 .lang-switch button:hover { color: var(--text); }
 .lang-switch button[aria-pressed="true"] { background: var(--blue); color: #fff; font-weight: 600; }
 
-main { max-width: var(--max); margin: 0 auto; padding: 0 24px; position: relative; }
+main { max-width: var(--max); margin: 0 auto; padding: 0 24px; position: relative; overflow-x: clip; }
+.hero > *, .about-grid > *, .skills > *, .featured > *, .grid > * { min-width: 0; }
 
 /* WEBS */
 .web { position: absolute; pointer-events: none; z-index: 0; }
@@ -224,6 +225,18 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; position: relativ
   .nav nav a:not(.nav-cta) { display: none; }
   .skills, .grid { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
+  main { padding: 0 18px; }
+  .nav { padding: 12px 18px; }
+  .nav nav { gap: 10px; }
+  .logo { font-size: 1.45rem; }
+  .eyebrow { font-size: 0.78rem; overflow-wrap: anywhere; }
+  .lead { font-size: 1.02rem; }
+  .terminal { box-shadow: 5px 5px 0 var(--red); }
+  .terminal pre { padding: 16px; font-size: 0.72rem; }
+  .stats li { flex: 1 1 calc(50% - 8px); min-width: 0; padding: 14px 16px; }
+  .web-hero { width: 300px; height: 300px; right: -120px; }
+  .web-corner { width: 220px; height: 220px; left: -100px; }
+  .web-contact { width: 360px; height: 360px; margin-left: -180px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
