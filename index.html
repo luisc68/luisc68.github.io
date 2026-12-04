@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Luis Cerna Huertas · Web Developer</title>
+  <meta name="description" content="Portfolio of José Luis Cerna Huertas, a full stack web developer from Peru living in Costa Rica." />
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/116054815?v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#inicio" class="logo"><svg class="logo-spider" viewBox="0 0 64 64" aria-hidden="true"><g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M26 28 14 18 6 22M26 32 10 30 4 36M27 36 14 42 8 52M29 39 22 50 22 60M38 28 50 18 58 22M38 32 54 30 60 36M37 36 50 42 56 52M35 39 42 50 42 60"/></g><ellipse cx="32" cy="36" rx="8" ry="10" fill="#e4262f" stroke="#fff" stroke-width="2"/><circle cx="32" cy="24" r="6" fill="#e4262f" stroke="#fff" stroke-width="2"/><circle cx="29.5" cy="23" r="1.6" fill="#fff"/><circle cx="34.5" cy="23" r="1.6" fill="#fff"/></svg>jl<span>.cerna</span></a>
+    <nav>
+      <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+      <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+      <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a href="#contacto" class="nav-cta" data-i18n="nav.contact">Contacto</a>
+      <div class="lang-switch mono" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="spider" id="spider" title="↑"><div class="thread"></div><svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M26 28 14 18 6 22M26 32 10 30 4 36M27 36 14 42 8 52M29 39 22 50 22 60M38 28 50 18 58 22M38 32 54 30 60 36M37 36 50 42 56 52M35 39 42 50 42 60"/></g><ellipse cx="32" cy="36" rx="8" ry="10" fill="#e4262f" stroke="#fff" stroke-width="2"/><circle cx="32" cy="24" r="6" fill="#e4262f" stroke="#fff" stroke-width="2"/><circle cx="29.5" cy="23" r="1.6" fill="#fff"/><circle cx="34.5" cy="23" r="1.6" fill="#fff"/></svg></div>
+
+  <main>
+    <svg class="web web-hero" data-web="10,7"></svg>
+    <svg class="web web-corner" data-web="8,5"></svg>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow mono" data-i18n="hero.eyebrow">&lt;tu amigable desarrollador web del vecindario /&gt;</p>
+        <h1>José Luis<br /><span class="accent">Cerna Huertas</span></h1>
+        <p class="lead" data-i18n="hero.lead">Desarrollador web full stack de Perú viviendo en Costa Rica. Construyo interfaces con React, Next.js y Angular, y APIs con Node.js, Express, Prisma y Python.</p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary" data-i18n="hero.cta">Ver proyectos</a>
+          <a href="https://github.com/luisc68" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="terminal">
+        <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">~/luisc68</span></div>
+        <pre class="mono"><code><span class="c-k">const</span> <span class="c-v">dev</span> = {
+  name: <span class="c-s">"José Luis Cerna"</span>,
+  from: <span class="c-s">"Perú"</span>,
+  basedIn: <span class="c-s">"Costa Rica"</span>,
+  role: <span class="c-s">"Full Stack Developer"</span>,
+  frontend: [<span class="c-s">"React"</span>, <span class="c-s">"Next.js"</span>, <span class="c-s">"Angular"</span>],
+  backend: [<span class="c-s">"Node"</span>, <span class="c-s">"Express"</span>, <span class="c-s">"Prisma"</span>],
+  extras: [<span class="c-s">"Python"</span>, <span class="c-s">"Kotlin"</span>, <span class="c-s">"Java"</span>],
+  languages: [<span class="c-s">"Español"</span>, <span class="c-s">"English"</span>],
+  repos: <span class="c-n">22</span>,
+};<span class="cursor">▍</span></code></pre>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section about">
+      <div class="section-head">
+        <span class="mono num">01</span>
+        <h2 data-i18n="about.title">Sobre mí</h2>
+      </div>
+      <div class="about-grid">
+        <div class="avatar-wrap"><img class="avatar" src="https://avatars.githubusercontent.com/u/116054815?v=4" alt="José Luis Cerna Huertas" /></div>
+        <div>
+          <p data-i18n="about.p1">Soy un desarrollador web apasionado, originario de Perú y radicado en Costa Rica. Me gusta construir productos completos: desde la interfaz que usa la gente hasta la API y la base de datos que la sostienen.</p>
+          <p data-i18n="about.p2">He trabajado en tiendas en línea, sistemas financieros para cooperativas, dashboards de estadísticas en tiempo real, apps móviles Android y herramientas de automatización en Python. También he participado en hackatones, donde disfruto llevar una idea a un prototipo funcional en poco tiempo.</p>
+          <ul class="stats">
+            <li><strong>22</strong><span data-i18n="about.s1">repos públicos</span></li>
+            <li><strong>4</strong><span data-i18n="about.s2">demos en línea</span></li>
+            <li><strong>6+</strong><span data-i18n="about.s3">lenguajes</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="section">
+      <div class="section-head">
+        <span class="mono num">02</span>
+        <h2 data-i18n="skills.title">Habilidades</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul class="tags">
+            <li>HTML5</li><li>CSS3 / SCSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Angular</li><li>Bootstrap</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <ul class="tags">
+            <li>Node.js</li><li>Express</li><li>Prisma ORM</li><li>Python</li><li>Flask</li><li>REST APIs</li><li>Docker</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills.db">Bases de datos</h3>
+          <ul class="tags">
+            <li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills.mobile">Móvil</h3>
+          <ul class="tags">
+            <li>Android</li><li>Kotlin</li><li>Java</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills.tools">Herramientas</h3>
+          <ul class="tags">
+            <li>Git / GitHub</li><li>Postman</li><li>Cypress</li><li>Linux</li><li>Bash</li><li>Netlify</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 data-i18n="skills.design">Diseño</h3>
+          <ul class="tags">
+            <li>Figma</li><li>Photoshop</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS DESTACADOS -->
+    <section id="proyectos" class="section">
+      <div class="section-head">
+        <span class="mono num">03</span>
+        <h2 data-i18n="featured.title">Proyectos destacados</h2>
+      </div>
+
+      <div class="featured">
+        <article class="project">
+          <div class="project-visual v-glance"><span>GlanceValue</span></div>
+          <div class="project-body">
+            <p class="mono kicker" data-i18n="p.glance.k">Web · Tiempo real</p>
+            <h3>GlanceValue</h3>
+            <p data-i18n="p.glance.d">Aplicación que visualiza en tiempo real las estadísticas de los jugadores de un equipo de videojuegos, para entender el rendimiento de un vistazo y tomar decisiones estratégicas durante la partida.</p>
+            <ul class="tags small"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <div class="links">
+              <a href="https://glancevalue.netlify.app" target="_blank" rel="noopener">Demo ↗</a>
+              <a href="https://github.com/luisc68/GlanceValue" target="_blank" rel="noopener" data-i18n="link.code">Código ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual v-icell"><span>iCell Store</span></div>
+          <div class="project-body">
+            <p class="mono kicker">Full stack · E-commerce</p>
+            <h3>iCell Store</h3>
+            <p data-i18n="p.icell.d">Tienda en línea de celulares. Frontend en Next.js (con una versión previa en React) y backend propio en TypeScript con Express, Prisma y Docker.</p>
+            <ul class="tags small"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Express</li><li>Prisma</li></ul>
+            <div class="links">
+              <a href="https://icell-store.netlify.app" target="_blank" rel="noopener">Demo ↗</a>
+              <a href="https://github.com/luisc68/icell-store-nextjs" target="_blank" rel="noopener">Frontend ↗</a>
+              <a href="https://github.com/luisc68/icell-store-backend" target="_blank" rel="noopener">Backend ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual v-doreads"><span>Doreads</span></div>
+          <div class="project-body">
+            <p class="mono kicker" data-i18n="p.doreads.k">Full stack · Proyecto en equipo</p>
+            <h3>Doreads</h3>
+            <p data-i18n="p.doreads.d">Aplicación colaborativa con frontend en React y una API en TypeScript con Express y Prisma, que incluye linter, pruebas y contenedor Docker.</p>
+            <ul class="tags small"><li>React</li><li>TypeScript</li><li>Express</li><li>Prisma</li><li>Docker</li></ul>
+            <div class="links">
+              <a href="https://github.com/luisc68/doreads-frontend" target="_blank" rel="noopener">Frontend ↗</a>
+              <a href="https://github.com/luisc68/doreads-backend" target="_blank" rel="noopener">Backend ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual v-nikao"><span>NikaoWeb</span></div>
+          <div class="project-body">
+            <p class="mono kicker" data-i18n="p.nikao.k">Sitio web · Landing</p>
+            <h3>NikaoWeb</h3>
+            <p data-i18n="p.nikao.d">Sitio web de Nikao, una tienda para contratar servicios de desarrollo de páginas web. Maquetado con HTML, SCSS y JavaScript.</p>
+            <ul class="tags small"><li>HTML</li><li>SCSS</li><li>JavaScript</li></ul>
+            <div class="links">
+              <a href="https://nikaoweb.netlify.app" target="_blank" rel="noopener">Demo ↗</a>
+              <a href="https://github.com/luisc68/nikaoweb" target="_blank" rel="noopener" data-i18n="link.code">Código ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual v-python"><span>Pythonaut</span></div>
+          <div class="project-body">
+            <p class="mono kicker" data-i18n="p.python.k">Automatización · Python</p>
+            <h3>Pythonaut</h3>
+            <p data-i18n="p.python.d">Herramienta que automatiza la edición de videos combinando clips de fondo con publicaciones de Reddit, y los sube a Instagram Reels y TikTok.</p>
+            <ul class="tags small"><li>Python</li><li data-i18n="tag.automation">Automatización</li><li>Video</li></ul>
+            <div class="links">
+              <a href="https://github.com/luisc68/pythonaut" target="_blank" rel="noopener" data-i18n="link.code">Código ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual v-coop"><span data-i18n="p.coop.v">Cooperativa API</span></div>
+          <div class="project-body">
+            <p class="mono kicker">Backend · Fintech</p>
+            <h3>Cooperativa TS</h3>
+            <p data-i18n="p.coop.d">API RESTful para el backoffice financiero de una cooperativa del sector educación, complementada con reportes contables automatizados en Python y gráficos con PyPlot.</p>
+            <ul class="tags small"><li>TypeScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>Python</li></ul>
+            <div class="links">
+              <a href="https://github.com/luisc68/cooperativats" target="_blank" rel="noopener">API ↗</a>
+              <a href="https://github.com/luisc68/trabajocolab" target="_blank" rel="noopener" data-i18n="link.reports">Reportes ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MÁS PROYECTOS -->
+    <section id="mas-proyectos" class="section">
+      <div class="section-head">
+        <span class="mono num">04</span>
+        <h2 data-i18n="more.title">Más proyectos</h2>
+      </div>
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all" data-i18n="filter.all">Todos</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="api">APIs</button>
+        <button class="filter" data-filter="mobile" data-i18n="filter.mobile">Móvil</button>
+        <button class="filter" data-filter="python">Python</button>
+      </div>
+      <div class="grid" id="repo-grid"></div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+      <svg class="web web-contact" data-web="12,7"></svg>
+      <div class="section-head">
+        <span class="mono num">05</span>
+        <h2 data-i18n="contact.title">Contacto</h2>
+      </div>
+      <p class="lead" data-i18n="contact.lead">¿Tienes un proyecto en mente o una oportunidad laboral? Escríbeme, me encantaría conversar.</p>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/jose-luis-cerna-huertas" target="_blank" rel="noopener" class="btn btn-primary">LinkedIn ↗</a>
+        <a href="https://github.com/luisc68" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://twitter.com/05_joseluis" target="_blank" rel="noopener" class="btn btn-ghost">X / Twitter ↗</a>
+        <a href="https://instagram.com/josecernah" target="_blank" rel="noopener" class="btn btn-ghost">Instagram ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>© <span id="year"></span> José Luis Cerna Huertas · <span data-i18n="footer">Hecho con HTML, CSS y JS</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
